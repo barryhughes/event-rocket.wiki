@@ -1,6 +1,6 @@
-Event Rocket itself consists of several mini-projects, each of which aims to solve a particular problem or add some new functionality. Though they are effectively brought together under the Event Rocket umbrella, a general goal is that they could easily be separated out and function as standalone extensions.
+Event Rocket itself consists of several modules, each of which aims to solve a particular problem or add some new functionality. Though they are effectively brought together under the Event Rocket umbrella, a general goal is that they could easily be separated out and function as standalone extensions.
 
-### Current projects
+### Current modules/projects
 
 * 404 Laser: a set of tools and behaviours to help manage/reduce the potential for 404 errors `1.3`
 * GPS: adds tools to manually adjust and fine tune the geographic coordinates of venues `1.2`
