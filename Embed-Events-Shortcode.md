@@ -1,0 +1,44 @@
+> This page is a work in progress and relates to the new `[event_embed]` shortcode ... it is not ready for use just yet, however and the corresponding code *is not* currently in the stable release available on wordpress.org.
+
+The `[event-embed]` shortcode allows events to be embedded within pages, posts and anywhere else that shortcodes can be parsed. It accepts the following parameters:
+
+* event (or events)
+* category (or categories)
+* tag (or tags)
+* from
+* to
+* limit
+* template
+
+### Specifying events, categories and tags
+
+The event, category and tag parameters accept both post (or term) IDs and slugs. So for example this will work:
+
+`[event-embed event="10"]`
+
+And so will this:
+
+`[event-embed event="my-test-event"]`
+
+You can also combine multiple different IDs or slugs - all of these examples are valid:
+
+* `[event-embed event="5,10,15"]`
+* `[event-embed event="test-event-1,test-event-2"]`
+* `[event-embed event="6,9,test-event,10"]`
+
+Of course if you are specifying multiple events it may make more sense to use an `events` parameter, rather than `event` - that's completely possible:
+
+`[event-embed events="7,8,9,some-event-or-other,20"]`
+
+And the same thing is essentially true of categories and tags - please see these examples:
+
+* `[event-embed tag="5, 9, my-tag"]`
+* `[event-embed categories="78,90,category-slug,51"]`
+
+Last but not least, it is possible to identify events, categories or tags for _exclusion_ - simply by using the `-` symbol:
+
+`[event-embed category="20" event="-10"]`
+
+This would include events from whichever category has an ID of 20 but _exclude_ event 10, if it otherwise happened to be a part of the result set. This also works with slugs:
+
+`[event-embed tags="fresh,music" events="-one-off-event,-weekly-staff-meeting"]`
