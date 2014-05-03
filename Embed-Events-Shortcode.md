@@ -1,6 +1,6 @@
 > This page is a work in progress and relates to the new `[event_embed]` shortcode ... it is not ready for use just yet, however and the corresponding code *is not* currently in the stable release available on wordpress.org.
 
-The `[event-embed]` shortcode allows events to be embedded within pages, posts and anywhere else that shortcodes can be parsed. It accepts the following parameters:
+Embedding events is possible either by using the `[event-embed]` shortcode from within pages, posts (or anywhere else that shortcodes can be parsed) or else programmatically from within a theme functions file or some other piece of code. However it is deployed, it accepts the following parameters:
 
 * event (or events)
 * category (or categories)
@@ -9,6 +9,16 @@ The `[event-embed]` shortcode allows events to be embedded within pages, posts a
 * to
 * limit
 * template
+
+It is of course possible to use WordPress's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to do the same thing programmatically. Sometimes that's a bit ungainly and so the following approaches can also be used:
+
+``` php
+// Retrieve the events but don't display them
+$events = event_embed()->get( array( 'from' => '2014-01-01', 'to' => '2014-12-31' ) );
+
+// ... or, print the results straight away!
+event_embed()->render( array( 'from' => '2014-01-01', 'to' => '2014-12-31' ) );
+```
 
 ### Specifying events, categories and tags
 
