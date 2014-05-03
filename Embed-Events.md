@@ -1,4 +1,4 @@
-> This page is a work in progress and relates to the new `[event_embed]` shortcode ... it is not ready for use just yet, however and the corresponding code *is not* currently in the stable release available on wordpress.org.
+> This page is a work in progress and relates to the new `[event_embed]` shortcode ... it is not ready for use just yet, however, and nor is the corresponding code currently in the stable release as found in the wordpress.org plugin directory.
 
 Embedding events is possible either by using the `[event-embed]` shortcode from within pages, posts (or anywhere else that shortcodes can be parsed) or else programmatically from within a theme functions file or some other piece of code. Regardless of whether it is used as a shortcode or a "template tag", it accepts the following parameters:
 
