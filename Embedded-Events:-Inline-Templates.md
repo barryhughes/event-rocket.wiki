@@ -1,0 +1,52 @@
+When working with the `[event-embed]` shortcode it is possible to define inline templates, such as this:
+
+```
+[event-embed category="latest,public"]
+    {title} {excerpt} {start_date}
+[/event-embed]
+```
+
+In the above example, the shortcode output will consist of the event title, excerpt and start date and this will be repeated for each event matching the criteria provided in the parameters (all events categorized under both "latest" and "public", in this case).
+
+This is a very simply system and the template tags are all parameterless - in other words, they are simple placeholders.
+
+* `{title}` displays the event title
+* `{name}` is an alias of `{title}`
+* `{content}` displays the content (the event description)
+* `{excerpt}` is used to pull in the excerpt, following normal WordPress rules
+* `{thumbnail}` pulls in the post thumbnail/featured image, if there is one
+* `{start_date}` retrieves the event start date (formatted as per WordPress settings)
+* `{start_time}` as above, but displays the start time
+* `{end_date}` the event end date
+* `{end_time}` the event end time
+
+If you are a developer seeking a more comprehensive system then you will be happy to know it is easy to customize and extend! Read on...
+
+### Advanced customizations
+
+Each placeholder has a handler function - often an existing WordPress function - and this is defined in an array, essentially as follows:
+
+``` php
+$placeholders = array(
+	'{title}' => 'get_the_title',
+	'{name}' => 'get_the_title',
+	/* ... and more ... */
+);
+```
+
+You can modify this array and either change the handler functions or add new placeholders by using the `eventrocket_embedded_event_placeholders` filter hook. You don't even need to stick to the convention of using curly braces, you might define a completely new placeholder like `<!random_number!>` (probably you would not, but this is really just to illustrate the process):
+
+``` php
+add_filter( 'eventrocket_embedded_event_placeholders', 'my_new_inline_template_tag' );
+
+function my_new_inline_template_tag( $placeholders ) {
+    $placeholders['<!random_number!>'] = 'my_inline_template_tag_hander';
+    return $placeholders;
+}
+
+function my_inline_template_tag_handler() {
+    return rand( 0, 1000000 );
+}
+```
+
+Finally, you can add wrappers or anything else with the `eventrocket_embedded_event_output` filter hook. This lets you take the parsed output for each event and modify it to your heart's content.
