@@ -1,4 +1,4 @@
-When working with the `[event-embed]` shortcode it is possible to define inline templates, such as this:
+When working with [the `[event-embed]` shortcode](https://github.com/barryhughes/event-rocket/wiki/Embed-Events) it is possible to define inline templates, such as this:
 
 ```
 [event-embed category="latest,public"]
