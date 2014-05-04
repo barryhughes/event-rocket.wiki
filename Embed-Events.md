@@ -52,3 +52,25 @@ Last but not least, it is possible to identify events, categories or tags for _e
 This would include events from whichever category has an ID of 20 but _exclude_ event 10, if it otherwise happened to be a part of the result set. This also works with slugs:
 
 `[event-embed tags="fresh,music" events="-one-off-event,-weekly-staff-meeting"]`
+
+### How are events displayed?
+
+The plugin provides a very basic template which is used by default. However, it is also possible to specify a template with the template parameter:
+
+`[event-embed category="hot-events" template="single-event"]`
+
+This would attempt to use a template named _single-event.php_ and would use any such template that lives in the child theme - if there is a child theme - or else the parent/regular theme or else it will look and see if The Events Calendar itself contains such a template.
+
+Sometimes you may want to do something more exotic. An absolute filepath can be passed to accommodate this:
+
+`[event-embed tag="fresh" template="/var/www/custom-stuff/some-template.php"]`
+
+Finally, it is possible to define inline templates in this style:
+
+```
+[event-embed tag="featured" category="-private"]
+    {title} on {start_date}
+[/event-embed]
+```
+
+This approach is at once less flexible than using an actual PHP template but may also be much more convenient.
