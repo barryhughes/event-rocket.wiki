@@ -8,11 +8,10 @@ Event Rocket itself consists of several modules, each of which aims to solve a p
 * HUD ("Heads Up Display"): adds additional admin toolbar menu items `1.3.2`
 * Jettison: tools to clear up events data after deactivating The Events Calendar `1.4`
 * Nosecone: makes it possible to position the main events page on the front page of the blog `1.1`
-* Shortcodes: embed event goodness arbitrarily into pages and posts via shortcodes `1.0`
+* Shortcodes: embed event goodness arbitrarily into pages and posts via shortcodes `1.0` `1.4.1`
 
 ### In progress
 
-* Enhancements to the shortcodes module
 * Project Radio: API offering lightweight communication of events data between installations
 
 ### Planned
