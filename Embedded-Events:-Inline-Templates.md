@@ -49,4 +49,6 @@ function my_inline_template_tag_handler() {
 }
 ```
 
+It's also worth noting that you can use shortcodes within your inline template (and the `$post` global will be set appropriately so they will "know" which event is being displayed).
+
 Finally, you can add wrappers or anything else with the `eventrocket_embedded_event_output` filter hook. This lets you take the parsed output for each event and modify it to your heart's content.
