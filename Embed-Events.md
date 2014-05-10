@@ -13,7 +13,7 @@ Embedding events is possible either by using the `[event_embed]` shortcode from 
 It is of course possible to use WordPress's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to do the same thing programmatically. Sometimes that's a bit ungainly and so the following approaches can also be used:
 
 ``` php
-// Retrieve the events but don't display them
+// Retrieve the HTML but don't display
 $events = event_embed()->get( array( 'from' => '2014-01-01', 'to' => '2014-12-31' ) );
 
 // ... or, print the results straight away!
