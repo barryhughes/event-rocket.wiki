@@ -73,4 +73,4 @@ Finally, it is possible to define inline templates in this style:
 [/event_embed]
 ```
 
-This approach is at once less flexible than using an actual PHP template but may also be much more convenient. For full details of available template tags/placeholders, [please see here](https://github.com/barryhughes/event-rocket/wiki/Embedded-Events:-Inline-Templates).
+This approach is less flexible than using an actual PHP template but may also be much more convenient. For full details of available template tags/placeholders, [please see here](https://github.com/barryhughes/event-rocket/wiki/Embedded-Events:-Inline-Templates).
