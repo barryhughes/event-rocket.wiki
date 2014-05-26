@@ -10,9 +10,12 @@ In the above example, the shortcode output will consist of the event title, exce
 
 This is a very simply system and the template tags are all parameterless - in other words, they are simple placeholders.
 
+* `{url}` displays the single event URL
+* `{link}` is an alias of `{url}`
 * `{title}` displays the event title
 * `{name}` is an alias of `{title}`
 * `{content}` displays the content (the event description)
+* `{description}` is an alias of `{content}`
 * `{excerpt}` is used to pull in the excerpt, following normal WordPress rules
 * `{thumbnail}` pulls in the post thumbnail/featured image, if there is one
 * `{start_date}` retrieves the event start date (formatted as per WordPress settings)
