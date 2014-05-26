@@ -3,6 +3,8 @@
 Embedding events is possible either by using the `[event_embed]` shortcode from within pages, posts (or anywhere else that shortcodes can be parsed) or else programmatically from within a theme functions file or some other piece of code. Regardless of whether it is used as a shortcode or a "template tag", it accepts the following parameters:
 
 * event (or events)
+* venue (or venues)
+* organizer (or organizers)
 * category (or categories)
 * tag (or tags)
 * from
@@ -52,6 +54,16 @@ Last but not least, it is possible to identify events, categories or tags for _e
 This would include events from whichever category has an ID of 20 but _exclude_ event 10, if it otherwise happened to be a part of the result set. This also works with slugs:
 
 `[event_embed tags="fresh,music" events="-one-off-event,-weekly-staff-meeting"]`
+
+It is also possible to whittle the result set down to only include events at a specific venue (or arranged by a specific organizer):
+
+`[event_embed venue="the-plaza" organizer="2505"]`
+
+Like the above parameters, slugs and IDs can be used interchangeably. Also like the above, it is possible to apply a negative operator in order to exclude results where there is a link with a particular organizer or venue:
+
+`[event_embed organizers="-billy-the-fish,-6011"]`
+
+In that example we ignore any events organized by Billy the Fish or whomever has been assigned post ID 6011.
 
 ### How are events displayed?
 
