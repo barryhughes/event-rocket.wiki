@@ -14,7 +14,7 @@ What's particularly neat about inline templates is they let you embed dynamic ev
 Remember! Doors open at [event_embed event="some-fancy-conference"] {start_time} on {start_date} [/event_embed] so don't be late!
 ```
 
-That could live in a static page but, should the event subsequently be updated and re-scheduled, there will be no need to go back and manually update it.
+That could live in a static page but, should the event subsequently be updated and re-scheduled, there will be no need to go back and manually update it as the correct start time/date will be pulled in dynamically (but beware caching!).
 
 This is a very simply system and the template tags are all parameterless - in other words, they are simple placeholders.
 
