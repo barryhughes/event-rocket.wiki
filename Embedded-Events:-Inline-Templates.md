@@ -1,9 +1,9 @@
 When working with [the `[event-embed]` shortcode](https://github.com/barryhughes/event-rocket/wiki/Embed-Events) it is possible to define inline templates, such as this:
 
 ```
-[event-embed category="latest,public"]
+[event_embed category="latest,public"]
     {title} {excerpt} {start_date}
-[/event-embed]
+[/event_embed]
 ```
 
 In the above example, the shortcode output will consist of the event title, excerpt and start date and this will be repeated for each event matching the criteria provided in the parameters (all events categorized under both "latest" and "public", in this case).
