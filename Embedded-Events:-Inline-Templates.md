@@ -8,6 +8,14 @@ When working with [the `[event_embed]` shortcode](https://github.com/barryhughes
 
 In the above example, the shortcode output will consist of the event title, excerpt and start date and this will be repeated for each event matching the criteria provided in the parameters (all events categorized under both "latest" and "public", in this case).
 
+What's particularly neat about inline templates is they let you embed dynamic event data into paragraphs within other posts and pages:
+
+```
+Remember! Doors open at [event_embed event="some-fancy-conference"] {start_time} on {start_date} [/event_embed] so don't be late!
+```
+
+That could live in a static page but, should the event subsequently be updated and re-scheduled, there will be no need to go back and manually update it.
+
 This is a very simply system and the template tags are all parameterless - in other words, they are simple placeholders.
 
 * `{url}` displays the single event URL
