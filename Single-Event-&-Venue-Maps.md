@@ -24,7 +24,7 @@ If you do this please bear in mind that Event Rocket's embedded map system relie
 
 (This new system theoretically supports multiple maps per page - hence the 0 is used to identify the first embedded map on the page and, conventionally, this will be the only embedded map if it is a single event or venue page.)
 
-Last but my no means least, if collisions take place with another theme/plugin that also uses the Google Maps API, you can tell Event Rocket to stop loading the Google Maps API with:
+Last but by no means least, if collisions take place with another theme/plugin that also uses the Google Maps API, you can tell Event Rocket to stop loading the Google Maps API with:
 
 `add_filter( 'eventrocket_gps_add_gmap_api', '__return_false' );`
 
