@@ -14,7 +14,7 @@ For example, specifying the ID of the venue or event you are interested in when 
 [event_rocket_venue id="560"]
 ```
 
-More crucially, for PRO users, when working with the `[event_rocket_list]` and `[event_rocket_calendar]` shortcodes it may be desirable to narrow the results down to a specific category or tag (or a combination of categories and tags). Event Rocket handles this nicely via `category` and `tag` attributes (and, in a similar fashion to the [[Embed Events]] shortcode you can mix and match those attributes with their plural equivalents (and use IDs and slugs interchangeably):
+More crucially, for PRO users, when working with the `[event_rocket_list]` and `[event_rocket_calendar]` shortcodes it may be desirable to narrow the results down to a specific category or tag (or a combination of categories and tags). Event Rocket handles this nicely via `category` and `tag` attributes (and, in a similar fashion to the [[Embed Events]] shortcode, you can mix and match those attributes with their plural equivalents - and use IDs and slugs interchangeably):
 
 ```
 [event_rocket_calendar categories="holiday, music, 5611" tag="featured"]
