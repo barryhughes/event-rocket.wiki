@@ -20,5 +20,5 @@ More crucially, for PRO users, when working with the `[event_rocket_list]` and `
 [event_rocket_calendar categories="holiday, music, 5611" tag="featured"]
 ```
 
-One notable departure from the [[Events Embed]] shortcode is that you cannot specify negatives (ie categories to _exclude)_ - simply because the underlying widget itself does not support this.
+One notable departure from the [[Embed Events]] shortcode is that you cannot specify negatives (ie categories to _exclude)_ - simply because the underlying widget itself does not support this.
 
