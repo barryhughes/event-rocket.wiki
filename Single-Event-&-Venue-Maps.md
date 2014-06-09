@@ -18,7 +18,7 @@ It's also possible to override the embedded map template completely - just name 
 
 `wp-content/themes/twentytwentytwo/tribe-events/eventrocket/embedded_map.php`
 
-If you do this please bear in mind that Event Rocket's embedded map system relies on embedded event containers having an ID in the following pattern:
+If you do this please bear in mind that Event Rocket's embedded map system relies on embedded map containers having an ID in the following pattern:
 
 `eventrocket_map_0`
 
