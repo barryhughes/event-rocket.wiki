@@ -26,6 +26,6 @@ If you do this please bear in mind that Event Rocket's embedded map system relie
 
 Last but my no means least, if collisions take place with another theme/plugin that also uses the Google Maps API, you can tell Event Rocket to stop loading the Google Maps API with:
 
-`add_filter( 'eventrocket_gps_add_gmap_api', '__return_false' );
+`add_filter( 'eventrocket_gps_add_gmap_api', '__return_false' );`
 
 If that is put in place, however, no guarantees can be provided that it will work as expected.
