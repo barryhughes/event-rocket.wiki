@@ -29,7 +29,14 @@ $events = event_embed()->get( array(
     'to'   => '2014-12-31' 
 ) );
 
-// ... or, print the results straight away (using 5.4 syntax in this example)
+// You can now do something interesting
+// with the events...
+foreach ( $events as $event ) {
+    /* Something interesting! */
+}
+
+// ... or, print the results straight away 
+// (using PHP 5.4 syntax in this example)
 event_embed()->render( [
     'from' => '2014-01-01', 
     'to'   => '2014-12-31' 
