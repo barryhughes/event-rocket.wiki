@@ -1,4 +1,6 @@
-Most of the modules comprising Event Rocket are automatically enabled. However, that may not be desirable in every case - the more experimental modules in particular may need to be deactivated in some situations and this is possible by making use of the module manager.
+*Important! This is no longer available as of 2.0*
+
+Previously it was possible to disable unwanted modules with a short snippet like this:
 
 ```php
 add_action( 'eventrocket_modules_preload', function() { 
@@ -6,10 +8,4 @@ add_action( 'eventrocket_modules_preload', function() {
 } );
 ```
 
-Conversely it may be desirable to forcibly enable some modules that are not enabled by default (or not _normally_ enabled by default):
-
-```php
-add_action( 'eventrocket_modules_preload', function() { 
-    EventRocketModules::enable( 'jettison' ); 
-} );
-```
+That is no longer possible. The 2.0 release saw a reduction in the number of capabilities (some were effectively rolled into The Events Calendar itself) and to keep things simple module management was also removed.
