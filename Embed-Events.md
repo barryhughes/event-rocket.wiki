@@ -30,6 +30,20 @@ $events = event_embed()->get( array( 'from' => '2014-01-01', 'to' => '2014-12-31
 event_embed()->render( array( 'from' => '2014-01-01', 'to' => '2014-12-31' ) );
 ```
 
+Doing this is not dissimilar to setting up a query via the tribe_get_events() function provided by The Events Calendar itself - but arguably offers a friendlier syntax (particularly when it comes to taxonomy queries) besides the ability to instantly render events with a template of your choosing:
+
+``` php
+$args = array(
+    'from' =>     '2015-01-01',
+    'tags' =>     'featured, -pleaseignore, -alsoignore',
+    'template' => 'custom-event-renderer'
+);
+
+event_embed()->render( $args );
+```
+
+The choice is yours!
+
 ### Specifying events, categories and tags
 
 The event, category and tag parameters accept both post (or term) IDs and slugs. So for example this will work:
