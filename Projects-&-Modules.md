@@ -2,13 +2,12 @@ Event Rocket itself consists of several modules, each of which aims to solve a p
 
 ### Current modules/projects
 
-* 404 Laser: a set of tools and behaviours to help manage/reduce the potential for 404 errors `1.3`
-* GPS: adds tools to manually adjust and fine tune the geographic coordinates of venues `1.2`
-* Ground Control: links the other projects/modules together into something like a cohesive WordPress plugin `1.4`
-* HUD ("Heads Up Display"): adds additional admin toolbar menu items `1.3.2`
-* Jettison: tools to clear up events data after deactivating The Events Calendar `1.4`
-* Nosecone: makes it possible to position the main events page on the front page of the blog `1.1`
-* Shortcodes: embed event goodness arbitrarily into pages and posts via shortcodes `1.0` `1.4.1`
+* 404 Helper: a set of tools and behaviours to help manage/reduce the potential for 404 errors `1.3`
+* Venue positioning: adds tools to manually adjust and fine tune the geographic coordinates of venues `1.2`
+* Admin Menus: adds additional admin toolbar menu items `1.3.2`
+* Cleanup Tools: tools to clear up events data after deactivating The Events Calendar `1.4`
+* Frontpage Events: makes it possible to position the main events page on the front page of the blog `1.1`
+* Shortcodes: embed event goodness arbitrarily into pages and posts via shortcodes `1.0` `1.4.1` `2.0`
 
 ### In progress
 
