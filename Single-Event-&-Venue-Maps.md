@@ -1,3 +1,5 @@
+*Important! This note has been kept in place for users of 1.5.0 and 1.5.1, but this functionality has been removed from 2.0 as it now exists within The Events Calendar/Events Calendar PRO*
+
 As of the 1.5.0 release Event Rocket will replace the default maps that show on single event (and venue) pages with its own.
 
 The rationale for this is that, at least up until The Events Calendar 3.6, embedded maps rely on the venue's street address. Event Rocket though supports precise editing of the venue coordinates - but if default maps are used this is only evident within map view itself ... which isn't ideal. By swapping out The Events Calendar's own embedded maps with a newer approach, though, we can ensure the exact coordinates are used.
