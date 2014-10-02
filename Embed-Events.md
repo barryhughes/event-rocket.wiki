@@ -24,10 +24,16 @@ It is of course possible to use WordPress's [do_shortcode()](http://codex.wordpr
 
 ``` php
 // Retrieve the HTML but don't display
-$events = event_embed()->get( array( 'from' => '2014-01-01', 'to' => '2014-12-31' ) );
+$events = event_embed()->get( array( 
+    'from' => '2014-01-01', 
+    'to'   => '2014-12-31' 
+) );
 
-// ... or, print the results straight away!
-event_embed()->render( array( 'from' => '2014-01-01', 'to' => '2014-12-31' ) );
+// ... or, print the results straight away (using 5.4 syntax in this example)
+event_embed()->render( [
+    'from' => '2014-01-01', 
+    'to'   => '2014-12-31' 
+] );
 ```
 
 Doing this is not dissimilar to setting up a query via the tribe_get_events() function provided by The Events Calendar itself - but arguably offers a friendlier syntax (particularly when it comes to taxonomy queries) besides the ability to instantly render events with a template of your choosing:
