@@ -1,6 +1,8 @@
-> This page relates to the new `[event_embed]` shortcode ... it's brand new as of the 1.4.1 release and may therefore exhibit some quirks
+Sometimes it is handy to embed one or more events in arbitrary posts and pages.
 
-Embedding events is possible either by using the `[event_embed]` shortcode from within pages, posts (or anywhere else that shortcodes can be parsed) or else programmatically from within a theme functions file or some other piece of code. Regardless of whether it is used as a shortcode or a "template tag", it accepts the following parameters:
+Event Rocket makes this easier by providing the `[event_embed]` shortcode - and the same system can also be accessed programmatically from within a theme functions file or some other piece of code like a plugin.
+
+Regardless of whether it is used as a shortcode or a "template tag", it accepts the following parameters:
 
 * event (or events)
 * venue (or venues)
@@ -11,8 +13,14 @@ Embedding events is possible either by using the `[event_embed]` shortcode from 
 * to
 * limit
 * template
+* nothing_found_test
+* nothing_found_template
 
-It is of course possible to use WordPress's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to do the same thing programmatically. Sometimes that's a bit ungainly and so the following approaches can also be used:
+It's a flexible and adapatable system that can even be used to effectively build up new "event views" with minimal effort.
+
+### Using `[event_embed]` programmatically
+
+It is of course possible to use WordPress's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to programmatically utilize this system, but sometimes that's a bit ungainly and so the following approaches can also be used:
 
 ``` php
 // Retrieve the HTML but don't display
@@ -77,7 +85,7 @@ Sometimes you may want to do something more exotic. An absolute filepath can be 
 
 `[event_embed tag="fresh" template="/var/www/custom-stuff/some-template.php"]`
 
-Finally, it is possible to define inline templates in this style:
+It is also possible to define inline templates in this style:
 
 ```
 [event_embed tag="featured" category="-private"]
@@ -86,3 +94,19 @@ Finally, it is possible to define inline templates in this style:
 ```
 
 This approach is less flexible than using an actual PHP template but may also be much more convenient. For full details of available template tags/placeholders, [please see here](https://github.com/barryhughes/event-rocket/wiki/Embedded-Events:-Inline-Templates).
+
+### What if there are no events?
+
+If `[event_embed]` queries for events and none are returned then, by default, it will display nothing. It might be nice to add some text, though, and this can be done via the `nothing_found_text` parameter:
+
+```
+[event_embed tag="special" nothing_found_text="Sorry, there are no upcoming special events"]
+```
+
+If you need to take things a step further you can specify an actual template:
+
+```
+[event_embed tag="special" nothing_found_template="event-embed-404"]
+```
+
+In the above case, it will hunt for a file called _event-embed-404.php_ within your theme's _tribe-events_ subdirectory. If you prefer, you can pass in an absolute filepath to some location outside of your theme.
