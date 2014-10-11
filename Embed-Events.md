@@ -154,7 +154,7 @@ If you want to specify some other time limit you can do so:
 
 If you provide a number, it is interpreted as the number of seconds for which the output should be cached.
 
-It may seem obvious to many, but do bear in mind that until the cache is invalidated (ie, until the hour or two hour period expires) the output of the shortcode will stay the same. So, if you are using caching and you then add events that you expect will show up in the shortcode output but don't see them ... that is probably why ;-)
+It may seem obvious to many, but do bear in mind that until the cache is invalidated (ie, until the hour/two hour/whatever the caching period is expires) the output of the shortcode will stay the same. So, if you are using caching and you then add events that you expect will show up in the shortcode output but don't see them ... that is probably why ;-)
  
 ### Using `[event_embed]` programmatically
 
