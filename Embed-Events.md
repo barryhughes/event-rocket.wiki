@@ -98,7 +98,7 @@ Last but not least - and possibly most useful if you use a negative operator - y
 
 Above, we are telling the system to query for events categorized in "western" that also are tagged with "weepy" (not either/or).
 
-**Caution!** When you start combining positive terms, negative terms, "and" `+` operators and/or "and logic" a complex stew begins to form. Use at risk (or, at least, think hard about whether or not it is really necessary).
+**Caution!** When you start combining positive terms, negative terms, "and" `+` operators and overall "and logic" a complex stew begins to form ... use at your own risk (or, at least, think hard about whether or not it is really necessary - and if the results are not as you expect, again, please think hard before posting for help in case it's actually doing what you've asked it to do).
 
 ### How are events displayed?
 
