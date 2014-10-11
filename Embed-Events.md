@@ -63,6 +63,43 @@ Like the above parameters, slugs and IDs can be used interchangeably. Also like 
 
 In that example we ignore any events organized by Billy the Fish or whomever has been assigned post ID 6011.
 
+### More complicated category queries
+
+This is all well and good, but what if you want to retrieve events that are categorized with both "family-friendly" *and* "dolphin-related"?
+
+`[event_embed categories="family-friendly, dolphin-related"]`
+
+The above will retrieve upcoming events that are categorized as either "family-friendly", or "dolphin-related", or both. If you want to tighten this up and only retrieve events categorized with **both** those terms you can use the `+` operator:
+
+`[event_embed categories="family-friendly + dolphin-related"]`
+
+You can extend this with additional "or" clauses, for instance:
+
+`[event_embed categories="family-friendly + dolphin-related, dance-music"]`
+
+This will look for any events that:
+
+* Have "family-friendly" **and** "dolphin-related" applied to them
+* _Or,_ those events that live in the "dance-music" category
+
+You can as before mix and match slugs and IDs - and you can have multiple, separate joins:
+
+`[event_embed categories="action + horror, horror + female-lead, -1"]
+
+In the above example we're looking out for events categorized in:
+
+* "action" **and** "horror"
+* _Or,_ "horror" **and** "female-lead"
+* _Or,_ those events not in category 1
+
+Last but not least - and possibly most useful if you use a negative operator - you can set the overall logic to "AND". This means the query will try to apply all the category (and tag) terms, positive or negative, that you apply:
+
+`[event_embed category="western" slug="weepy" logic="and"]`
+
+Above, we are telling the system to query for events categorized in "western" that also are tagged with "weepy" (not either/or).
+
+**Caution!** When you start combining positive terms, negative terms, "and" `+` operators and/or "and logic" a complex stew begins to form. Use at risk (or, at least, think hard about whether or not it is really necessary).
+
 ### How are events displayed?
 
 The plugin provides a very basic template which is used by default. However, it is also possible to specify a template with the template parameter:
@@ -101,6 +138,24 @@ If you need to take things a step further you can specify an actual template:
 
 In the above case, it will hunt for a file called _event-embed-404.php_ within your theme's _tribe-events_ subdirectory. If you prefer, you can pass in an absolute filepath to some location outside of your theme.
 
+### Caching
+
+If you have a situation where you are using `[event_embed]` multiple times in a single page, or with a complex set of category and tag parameters, or you are simply seeking to reduce the overall footprint, you can do so with caching.
+
+This is convenient where you have a page with dynamic elements that can't easily be cached at a higher level, yet where you can make savings along the way (such as by caching the output of each `[event_embed]` shortcode).
+
+`[event_embed cache="auto"]`
+
+In the above example (it would also work to use `cache="on"`) the output of the shortcode will be cached for the default period - 2hrs. When that period expires, it will query afresh.
+
+If you want to specify some other time limit you can do so:
+
+`[event_embed cache="3600"]`
+
+If you provide a number, it is interpreted as the number of seconds for which the output should be cached.
+
+It may seem obvious to many, but do bear in mind that until the cache is invalidated (ie, until the hour or two hour period expires) the output of the shortcode will stay the same. So, if you are using caching and you then add events that you expect will show up in the shortcode output but don't see them ... that is probably why ;-)
+ 
 ### Using `[event_embed]` programmatically
 
 All in all, this is a fairly flexible and easy to use means of querying for events. You won't necessarily want to restrict yourself to accessing it via shortcodes - and you don't have to.
