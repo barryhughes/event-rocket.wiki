@@ -1,6 +1,6 @@
 Sometimes it is handy to embed one or more events in arbitrary posts and pages.
 
-Event Rocket makes this easier by providing the `[event_embed]` shortcode - and the same system can also be accessed programmatically from within a theme functions file or some other piece of code like a plugin.
+Event Rocket makes this easier by providing the `[event_embed]` shortcode - it's not _just_ a shortcode, though: the same system can also be accessed programmatically from within a theme functions file or some other piece of code like a plugin.
 
 Regardless of whether it is used as a shortcode or a "template tag", it accepts the following parameters:
 
@@ -9,53 +9,16 @@ Regardless of whether it is used as a shortcode or a "template tag", it accepts 
 * organizer (or organizers)
 * category (or categories)
 * tag (or tags)
+* logic
 * from
 * to
 * limit
 * template
 * nothing_found_test
 * nothing_found_template
+* cache
 
 It's a flexible and adapatable system that can even be used to effectively build up new "event views" with minimal effort.
-
-### Using `[event_embed]` programmatically
-
-It is of course possible to use WordPress's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to programmatically utilize this system, but sometimes that's a bit ungainly and so the following approaches can also be used:
-
-``` php
-// Retrieve the HTML but don't display
-$events = event_embed()->get( array( 
-    'from' => '2014-01-01', 
-    'to'   => '2014-12-31' 
-) );
-
-// You can now do something interesting
-// with the events...
-foreach ( $events as $event ) {
-    /* Something interesting! */
-}
-
-// ... or, print the results straight away 
-// (using PHP 5.4 syntax in this example)
-event_embed()->render( [
-    'from' => '2014-01-01', 
-    'to'   => '2014-12-31' 
-] );
-```
-
-Doing this is not dissimilar to setting up a query via the tribe_get_events() function provided by The Events Calendar itself - but arguably offers a friendlier syntax (particularly when it comes to taxonomy queries) besides the ability to instantly render events with a template of your choosing:
-
-``` php
-$args = array(
-    'from' =>     '2015-01-01',
-    'tags' =>     'featured, -pleaseignore, -alsoignore',
-    'template' => 'custom-event-renderer'
-);
-
-event_embed()->render( $args );
-```
-
-The choice is yours!
 
 ### Specifying events, categories and tags
 
@@ -137,3 +100,46 @@ If you need to take things a step further you can specify an actual template:
 ```
 
 In the above case, it will hunt for a file called _event-embed-404.php_ within your theme's _tribe-events_ subdirectory. If you prefer, you can pass in an absolute filepath to some location outside of your theme.
+
+### Using `[event_embed]` programmatically
+
+It is of course possible to use WordPress's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to programmatically utilize this system, but sometimes that's a bit ungainly and so the following approaches can also be used:
+
+``` php
+// Retrieve the HTML but don't display
+$html = event_embed()->get( array( 
+    'from' => '2014-01-01', 
+    'to'   => '2014-12-31' 
+) );
+
+// You can now process the $html in some way
+// (or just save it for later...)
+$html = strtoupper( $html );
+
+// Then print it out
+echo $html;
+
+// ... or, if all you want is to print the results 
+// straight away you can do this (using PHP 5.4 
+// syntax in this example)
+event_embed()->render( [
+    'from' => '2014-01-01', 
+    'to'   => '2014-12-31' 
+] );
+
+// Last but not least, perhaps you want to get
+// your hands on the event posts themselves (again,
+// 5.4 syntax in use here - but you could of course
+// use old-school array notation)
+$event_posts = event_embed()->obtain( [
+    'categories' => 'youth + all-ages, -unsupervised'
+] );
+
+// Now you can iterate through the results and do
+// whatever you like with them
+foreach ( $event_posts as $single_event ) {
+    /* ... funky stuff goes here ... */
+}
+```
+
+Which approach you use, if you want to take a programmatic approach, is completely up to you and the circumstances you find yourself in :-)
