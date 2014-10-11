@@ -14,7 +14,7 @@ Regardless of whether it is used as a shortcode or a "template tag", it accepts 
 * to
 * limit
 * template
-* nothing_found_test
+* nothing_found_text
 * nothing_found_template
 * cache
 
