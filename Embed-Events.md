@@ -84,7 +84,7 @@ This will look for any events that:
 
 You can as before mix and match slugs and IDs - and you can have multiple, separate joins:
 
-`[event_embed categories="action + horror, horror + female-lead, -1"]
+`[event_embed categories="action + horror, horror + female-lead, -1"]`
 
 In the above example we're looking out for events categorized in:
 
