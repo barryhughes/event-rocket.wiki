@@ -105,7 +105,7 @@ In the above case, it will hunt for a file called _event-embed-404.php_ within y
 
 All in all, this is a fairly flexible and easy to use means of querying for events. You won't necessarily want to restrict yourself to accessing it via shortcodes - and you don't have to.
 
-Though you could of course use WordPresa's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to use it programmatically, you can in fact circumvent the Shortcode API altogether and use a much cleaner approach.
+Though you could of course use WordPress's [do_shortcode()](http://codex.wordpress.org/Function_Reference/do_shortcode) function in order to use it programmatically, you can in fact circumvent the Shortcode API altogether and use a much cleaner approach.
 
 The following examples show how it's done:
 
