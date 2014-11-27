@@ -9,6 +9,7 @@ Event Rocket is a WordPress plugin providing a set of experimental features that
  * You can do the same for venues and organizers
  * Take any event widget and embed it via a shortcode
 * Street venues not accurate enough? Specify precise coordinates for your venues, ideal for outward bound activities, concerts and more
+* Lets you set the main events page as the front page of your blog
 * Provides simple RSVP facilities
  * Can be activated/disabled on an event-by-event basis
  * Let all users indicate if they will attend an event or restrict to authenticated users (recommended!)
