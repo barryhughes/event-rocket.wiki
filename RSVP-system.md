@@ -9,4 +9,4 @@ That said, you are not forced to restrict things in this way and you are more th
 * Unlike authenticated users, however, they can only reply to confirm attendance, not to indicate their non-attendance
 * There is no CAPTCHA form to help protect against spam submissions - but the necessary hooks are in place to implement this or some other similar device if needed
 
-![Frontend RSVP form](http://files.codingkills.me/tribal/event-editor-rsvp-settings.png)
+![Frontend RSVP form](http://files.codingkills.me/tribal/rsvp-form-for-frontend-users.png)
