@@ -17,3 +17,4 @@ Event Rocket is a WordPress plugin providing a set of experimental features that
 * Provides cleanup functionality to remove all traces of The Events Calendar/Events Calendar PRO
  * Ideal for "resetting" a test site 
  * Also great if you no longer have a need for events functionality and just need to clean things up
+* Duplicate events with a single mouse click
