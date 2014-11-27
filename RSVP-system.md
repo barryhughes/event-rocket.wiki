@@ -1,6 +1,6 @@
 RSVP facilities allow users to indicate if they will (or will not) attend an event. The relevant settings can be found within the event editor:
 
-![RSVP settings within the event editor (The Events Calendar)](https://ps.w.org/event-rocket/assets/screenshot-7.png?rev=1030804)
+![RSVP settings within the event editor (The Events Calendar)](https://ps.w.org/event-rocket/assets/screenshot-7.png)
 
 It is recommended that you make use of the Restrict to Logged In Users setting! Otherwise, you may receive spurious 'spam' submissions.
 
