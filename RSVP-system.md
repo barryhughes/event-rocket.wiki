@@ -33,3 +33,36 @@ Changes you might implement may include:
 * Adding additional fields to gather more information
 * Implementing a CAPTCHA field to protect the form if you are opening it up to anonymous users
 
+## API
+
+Interacting with the RSVP system at code level is fairly easy. The best way to get to grips with it is, of course, grokking the code ... but here are a couple of examples of basic interaction:
+
+``` php
+// Get access to attendee data for a specific event
+$current_event = get_the_ID();
+$attendance    = eventrocket_rsvp()->attendance( $current_event );
+
+// Check if the current user is attending
+$this_user    = get_current_user_id();
+$is_attending = $attendance->is_user_attending( $this_user );
+
+// Do something with this information!
+if ( $is_attending ) send_congratulatory_email();
+```
+
+You can even add users to the attendee list, if you need to build a mechanism that doesn't use the RSVP form:
+
+``` php
+$some_event = $_POST['event_id_to_use'];
+$some_user  = $_POST['user_id_to_use'];
+
+$attendance = eventrocket_rsvp()->attendance( $some_event );
+$attendance->set_to_attend( $some_user );
+```
+
+How many have RSVP'd to a particular event?
+
+``` php
+$attendance = eventrocket_rsvp()->attendance( get_the_ID() );
+print $attendance->count_total_responses();
+```
