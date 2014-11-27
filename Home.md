@@ -5,14 +5,14 @@ Event Rocket is a WordPress plugin providing a set of experimental features that
 ### What can it do?
 
 * It provides a raft of shortcodes for your use
-** Query for and embed events in any page or post
-** You can do the same for venues and organizers
-** Take any event widget and embed it via a shortcode
+ * Query for and embed events in any page or post
+ * You can do the same for venues and organizers
+ * Take any event widget and embed it via a shortcode
 * Street venues not accurate enough? Specify precise coordinates for your venues, ideal for outward bound activities, concerts and more
 * Provides simple RSVP facilities
-** Can be activated/disabled on an event-by-event basis
-** Let all users indicate if they will attend an event or restrict to authenticated users (recommended!)
-** See a count of attendees in the event editor
+ * Can be activated/disabled on an event-by-event basis
+ * Let all users indicate if they will attend an event or restrict to authenticated users (recommended!)
+ * See a count of attendees in the event editor
 * Provides cleanup functionality to remove all traces of The Events Calendar/Events Calendar PRO
-** Ideal for "resetting" a test site 
-** Also great if you no longer have a need for events functionality and just need to clean things up
+ * Ideal for "resetting" a test site 
+ * Also great if you no longer have a need for events functionality and just need to clean things up
