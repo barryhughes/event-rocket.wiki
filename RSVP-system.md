@@ -57,8 +57,11 @@ You can even add users to the attendee list, if you need to build a mechanism th
 $some_event = $_POST['event_id_to_use'];
 $some_user  = $_POST['user_id_to_use'];
 
-// In reality of course you would sanitize and validate first
+// In reality of course you would sanitize and validate before using those values
+// ... in any case, first we obtain the attendance object for the event in question
 $attendance = eventrocket_rsvp()->attendance( $some_event );
+
+// Then we simply add the provided user ID to the list
 $attendance->set_to_attend( $some_user );
 ```
 
