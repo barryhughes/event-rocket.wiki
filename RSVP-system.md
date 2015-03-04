@@ -53,6 +53,9 @@ if ( $is_attending ) send_congratulatory_email();
 You can even add users to the attendee list, if you need to build a mechanism that doesn't use the RSVP form:
 
 ``` php
+// Collect your data (it goes without saying that blindly
+// accepting posted form data isn't really a good idea, 
+// but this is just a super simple example)
 $some_event = $_POST['event_id_to_use'];
 $some_user  = $_POST['user_id_to_use'];
 
