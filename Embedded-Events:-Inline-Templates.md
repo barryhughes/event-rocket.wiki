@@ -51,7 +51,7 @@ You can modify this array and either change the handler functions or add new pla
 add_filter( 'eventrocket_embedded_event_placeholders', 'my_new_inline_template_tag' );
 
 function my_new_inline_template_tag( $placeholders ) {
-    $placeholders['<!random_number!>'] = 'my_inline_template_tag_hander';
+    $placeholders['<!random_number!>'] = 'my_inline_template_tag_handler';
     return $placeholders;
 }
 
