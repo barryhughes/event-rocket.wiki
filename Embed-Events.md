@@ -20,6 +20,21 @@ Regardless of whether it is used as a shortcode or a "template tag", it accepts 
 
 It's a flexible and adapatable system that can even be used to effectively build up new "event views" with minimal effort.
 
+### Date and time parameters
+
+If you are interested in a specific date range you can optionally use the `from` and `to` parameters. In general it's recommended to use formatting like this:
+
+* `2015-12-31` dates by themselves
+* `2016-02-28 12:00:00` full dates and times when needed
+
+However, in fact it is a lot more flexible than that and can accept a wide range of different formats and even relative terms like these:
+
+* `now`
+* `tomorrow`
+* `yesterday`
+
+That's simply because, behind the scenes, PHP's marvellous [strtotime()](http://php.net/manual/en/function.strtotime.php) function is being used - so, if in doubt about what you can do here, please do consult the PHP manual for [strtotime()](http://php.net/manual/en/function.strtotime.php) first of all!
+
 ### Specifying events, categories and tags
 
 The event, category and tag parameters accept both post (or term) IDs and slugs. So for example this will work:
