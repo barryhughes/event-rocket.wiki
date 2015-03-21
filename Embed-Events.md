@@ -27,7 +27,7 @@ If you are interested in a specific date range you can optionally use the `from`
 * `2015-12-31` dates by themselves
 * `2016-02-28 12:00:00` full dates and times when needed
 
-However, in fact it is a lot more flexible than that and can accept a wide range of different formats and even relative terms like these:
+However, it is in fact a lot more flexible than that and can accept a wide range of different formats and even relative terms like these:
 
 * `now`
 * `tomorrow`
